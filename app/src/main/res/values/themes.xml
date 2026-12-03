@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ServiceLyNext" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/m3_ref_primary</item>
+        <item name="colorOnPrimary">@color/m3_ref_on_primary</item>
+        <item name="colorPrimaryContainer">@color/m3_ref_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/m3_ref_on_primary_container</item>
+        <item name="colorSecondary">@color/m3_ref_secondary</item>
+        <item name="colorOnSecondary">@color/m3_ref_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/m3_ref_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/m3_ref_on_secondary_container</item>
+        <item name="colorTertiary">@color/m3_ref_tertiary</item>
+        <item name="colorOnTertiary">@color/m3_ref_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/m3_ref_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/m3_ref_on_tertiary_container</item>
+        <item name="colorError">@color/m3_ref_error</item>
+        <item name="colorOnError">@color/m3_ref_on_error</item>
+        <item name="colorErrorContainer">@color/m3_ref_error_container</item>
+        <item name="colorOnErrorContainer">@color/m3_ref_on_error_container</item>
+        <item name="colorBackground">@color/m3_ref_background</item>
+        <item name="colorOnBackground">@color/m3_ref_on_background</item>
+        <item name="colorSurface">@color/m3_ref_surface</item>
+        <item name="colorSurfaceContainer">@color/m3_ref_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/m3_ref_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/m3_ref_surface_container_highest</item>
+        <item name="colorOnSurface">@color/m3_ref_on_surface</item>
+        <item name="colorSurfaceVariant">@color/m3_ref_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/m3_ref_on_surface_variant</item>
+        <item name="colorOutline">@color/m3_ref_outline</item>
+        <item name="colorOutlineVariant">@color/m3_ref_outline_variant</item>
+        <item name="colorScrim">@color/m3_ref_scrim</item>
+        <item name="colorInverseSurface">@color/m3_ref_inverse_surface</item>
+        <item name="colorInverseOnSurface">@color/m3_ref_inverse_on_surface</item>
+        <item name="colorInversePrimary">@color/m3_ref_inverse_primary</item>
+        <item name="colorSurfaceDim">@color/m3_ref_surface_dim</item>
+        <item name="colorSurfaceBright">@color/m3_ref_surface_bright</item>
+        <item name="colorSurfaceContainerLow">@color/m3_ref_surface_container_low</item>
+        <item name="colorSurfaceContainerLowest">@color/m3_ref_surface_container_lowest</item>
+    </style>
+
+    <style name="Theme.ServiceLyNext.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/m3_ref_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_servicely_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.ServiceLyNext</item>
+    </style>
+</resources>
