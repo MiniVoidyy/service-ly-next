@@ -1,9 +1,14 @@
 package com.servicelynext.ui.settings
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.remember
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Accessibility
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -53,16 +58,18 @@ fun SettingsScreen() {
                                 text = "Theme",
                                 style = MaterialTheme.typography.titleMedium
                             )
-                            Switch(
-                                checked = dynamicColor,
-                                onCheckedChange = { dynamicColor = it }
-                            ) {
+                            Row {
+                                Switch(
+                                    checked = dynamicColor,
+                                    onCheckedChange = { dynamicColor = it }
+                                )
                                 Text(text = "Dynamic Color (Material You)")
                             }
-                            Switch(
-                                checked = darkTheme,
-                                onCheckedChange = { darkTheme = it }
-                            ) {
+                            Row {
+                                Switch(
+                                    checked = darkTheme,
+                                    onCheckedChange = { darkTheme = it }
+                                )
                                 Text(text = "Dark Theme")
                             }
                         }
@@ -80,27 +87,31 @@ fun SettingsScreen() {
                                 text = "Behavior",
                                 style = MaterialTheme.typography.titleMedium
                             )
-                            Switch(
-                                checked = autoStart,
-                                onCheckedChange = { autoStart = it }
-                            ) {
+                            Row {
+                                Switch(
+                                    checked = autoStart,
+                                    onCheckedChange = { autoStart = it }
+                                )
                                 Text(text = "Auto Start on Boot")
                             }
-                            Switch(
-                                checked = aggressiveHibernate,
-                                onCheckedChange = { aggressiveHibernate = it }
-                            ) {
-                                Text(text = "Aggressive Hibernate")
-                                Text(
-                                    text = "More aggressive app hibernation for battery savings",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                            Row {
+                                Switch(
+                                    checked = aggressiveHibernate,
+                                    onCheckedChange = { aggressiveHibernate = it }
                                 )
+                                Text(text = "Aggressive Hibernate")
                             }
-                            Switch(
-                                checked = batterySaver,
-                                onCheckedChange = { batterySaver = it }
-                            ) {
+                            Text(
+                                text = "More aggressive app hibernation for battery savings",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.padding(start = 48.dp)
+                            )
+                            Row {
+                                Switch(
+                                    checked = batterySaver,
+                                    onCheckedChange = { batterySaver = it }
+                                )
                                 Text(text = "Battery Saver Mode")
                             }
                         }
@@ -130,13 +141,11 @@ fun SettingsScreen() {
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
-                            Button(
-                                onClick = { /* open accessibility settings */ },
-                                colors = ButtonDefaults.buttonColors(
-                                    containerColor = MaterialTheme.colorScheme.primaryContainer,
-                                    contentColor = MaterialTheme.colorScheme.onPrimaryContainer
+                            Row {
+                                Icon(
+                                    imageVector = Icons.Default.Accessibility,
+                                    contentDescription = null
                                 )
-                            ) {
                                 Text(text = "Open Accessibility Settings")
                             }
                         }
