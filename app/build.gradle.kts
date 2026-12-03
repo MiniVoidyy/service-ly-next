@@ -36,7 +36,6 @@ android {
 
     kotlinOptions {
         jvmTarget = "1.8"
-        freeCompilerArgs = listOf("-P:org.jetbrains.kotlin:plugin.compose:suppressKotlinVersionCompatibilityCheck=true")
     }
 
     buildFeatures {
