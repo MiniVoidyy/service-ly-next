@@ -30,7 +30,7 @@ jobs:
           gradle --version
 
       - name: Build Debug APK
-        run: cd /home/runner/work/service-ly-next/service-ly-next && gradle assembleDebug --no-daemon
+        run: cd /home/runner/work/service-ly-next/service-ly-next && GRADLE_OPTS="-Dorg.gradle.jvmargs='-Xmx2048m -XX:MaxMetaspaceSize=512m'" gradle assembleDebug --no-daemon
 
       - name: Upload Debug APK
         uses: actions/upload-artifact@v4
