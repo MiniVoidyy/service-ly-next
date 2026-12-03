@@ -43,6 +43,10 @@ android {
         buildConfig = true
     }
 
+    composeOptions {
+        suppressKotlinVersionCompatibilityCheck = true
+    }
+
     packaging {
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
