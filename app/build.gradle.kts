@@ -44,7 +44,7 @@ android {
     }
 
     composeOptions {
-        suppressKotlinVersionCompatibilityCheck = true
+        kotlinCompilerExtensionVersion = "1.5.4"
     }
 
     packaging {
