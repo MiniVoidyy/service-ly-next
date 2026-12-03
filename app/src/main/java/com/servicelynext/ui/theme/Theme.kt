@@ -3,12 +3,8 @@ package com.servicelynext.ui.theme
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ColorScheme
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.unit.dp
 import com.servicelynext.R
 
 private val DarkColorScheme = ColorScheme(
@@ -43,10 +39,7 @@ private val DarkColorScheme = ColorScheme(
     inverseSurface = Color(0xFFE6E1E5),
     inverseOnSurface = Color(0xFF1C1B1F),
     inversePrimary = Color(0xFFF0EFF9),
-    surfaceDim = Color(0xFF131214),
-    surfaceBright = Color(0xFF3C3A3F),
-    surfaceContainerLow = Color(0xFF232227),
-    surfaceContainerLowest = Color(0xFF1D1C20)
+    surfaceTint = Color(0xFF6750A4)
 )
 
 private val LightColorScheme = ColorScheme(
@@ -81,26 +74,14 @@ private val LightColorScheme = ColorScheme(
     inverseSurface = Color(0xFF313033),
     inverseOnSurface = Color(0xFFF4EFF4),
     inversePrimary = Color(0xFFF0EFF9),
-    surfaceDim = Color(0xFFD8D2DA),
-    surfaceBright = Color(0xFFFFFBFE),
-    surfaceContainerLow = Color(0xFFFFFFFF),
-    surfaceContainerLowest = Color(0xFFFFFFFF)
+    surfaceTint = Color(0xFF6750A4)
 )
 
 @Composable
 fun ServiceLyTheme(
-    dynamicColor: Boolean = true,
     content: @Composable () -> Unit
 ) {
-    val colorScheme = when {
-        dynamicColor && isSystemInDarkTheme() -> dynamicDarkColorScheme()
-        dynamicColor -> dynamicLightColorScheme()
-        isSystemInDarkTheme() -> DarkColorScheme
-        else -> LightColorScheme
-    }
-    SideEffect {
-        // Apply dynamic color when available
-    }
+    val colorScheme = if (isSystemInDarkTheme()) DarkColorScheme else LightColorScheme
     MaterialTheme(
         colorScheme = colorScheme,
         typography = Typography,
